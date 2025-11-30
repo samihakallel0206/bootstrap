@@ -1,0 +1,13 @@
+/* test */
+*{
+    /* background-color: brown; */
+}
+
+.partie-droite{
+    position: absolute;
+    left: 70%;
+}
+.texte{
+    text-align: justify;
+    
+}
